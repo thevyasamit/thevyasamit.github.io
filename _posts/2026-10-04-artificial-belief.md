@@ -4,7 +4,7 @@ date: 2026-10-04
 tags: [ai, society, psychology, philosophy]
 # I drafted this post, so it is disclosed as such. Change to human-written
 # once you rewrite it in your own words.
-authorship: ai-written
+authorship: ai-assisted
 description: >-
   If you half-know a subject, AI can make you believe almost anything about it.
   I call that artificial belief, and it costs you when it matters.

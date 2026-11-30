@@ -46,7 +46,7 @@ One Markdown file in `_posts/`, named `YYYY-MM-DD-some-slug.md`:
 title: "The title of the post"
 date: 2026-09-01
 tags: [ai, gpu]              # must come from _data/tags.yml
-authorship: human-written    # or ai-written; required
+authorship: human-written    # or ai-assisted; required
 description: >-
   One or two sentences, 50-160 characters. This is the Google snippet and
   the post-list excerpt — worth writing properly.
@@ -79,13 +79,13 @@ Unpublished drafts go in `_drafts/` (no date in the filename); preview them with
 ## Tags and authorship
 
 Two separate controlled vocabularies. Provenance is not a topic, so keeping
-them apart stops "AI" (a subject) and "AI-written" (a disclosure) from
+them apart stops "AI" (a subject) and "AI-assisted" (a disclosure) from
 rendering as the same kind of chip.
 
 | File | Field | Values |
 | ---- | ----- | ------ |
 | `_data/tags.yml` | `tags:` | tech, ai, software, gpu, cpu, business, economy, finance, society, psychology, philosophy |
-| `_data/authorship.yml` | `authorship:` | human-written, ai-written |
+| `_data/authorship.yml` | `authorship:` | human-written, ai-assisted |
 
 **Adding a tag:** append an entry to `_data/tags.yml` with a `slug`, `label`
 and `description`, then use the slug in front matter. The filter chips, the

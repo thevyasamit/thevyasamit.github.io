@@ -2,7 +2,7 @@
 # Controlled vocabulary for the `authorship:` front matter field.
 # ---------------------------------------------------------------------------
 # Deliberately separate from _data/tags.yml. Provenance is a different
-# dimension from subject: "AI" (a topic) and "AI-written" (a disclosure) mean
+# dimension from subject: "AI" (a topic) and "AI-assisted" (a disclosure) mean
 # unrelated things, and showing them as identical chips would conflate them.
 #
 # Every post MUST declare one of these. There is no default on purpose --
@@ -23,9 +23,9 @@
   icon: pen
   iptc: https://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture
 
-- slug: ai-written
-  label: AI-written
-  short: Drafted with AI
-  description: Drafted with generative AI, then reviewed, edited and published by Amit Vyas.
+- slug: ai-assisted
+  label: AI-assisted
+  short: Written with AI assistance
+  description: Written with the help of generative AI, then reviewed, edited and published by Amit Vyas.
   icon: sparkle
   iptc: https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia

@@ -2,7 +2,7 @@
 title: "How to Learn with AI"
 date: 2026-10-05
 tags: [ai, psychology]
-authorship: ai-written
+authorship: ai-assisted
 description: >-
   AI is excellent at single pieces of knowledge and shakier where those pieces
   meet. Break a topic apart, understand each piece, then rebuild the whole
