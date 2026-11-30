@@ -14,11 +14,6 @@
              fetchpriority="high" decoding="async">
         <span class="profile__name">{{ site.author.name }}</span>
       </a>
-      {%- assign tl = site.data.home.tagline %}
-      <p class="tagline">
-        {{ tl.before }}
-        <s class="tagline__struck"><span class="u-visually-hidden">(crossed out:</span>{{ tl.struck }}<span class="u-visually-hidden">)</span></s>{{ tl.after }}
-      </p>
     </div>
 
     <button class="sidebar-hide" type="button" data-sidebar-toggle
@@ -48,6 +43,13 @@
       </ul>
     </nav>
 
+
+    <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false">
+      <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+      <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+      <span class="theme-toggle__label">Dark mode</span>
+    </button>
+
     <ul class="social" aria-label="Elsewhere on the web">
       {%- for s in site.data.social -%}
       <li>
@@ -60,12 +62,6 @@
       </li>
       {%- endfor -%}
     </ul>
-
-    <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false">
-      <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"></use></svg>
-      <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"></use></svg>
-      <span class="theme-toggle__label">Dark mode</span>
-    </button>
 
   </div>
 </header>

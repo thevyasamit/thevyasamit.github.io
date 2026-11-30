@@ -120,7 +120,7 @@ No HTML required — the content is YAML, the templates just render it.
 
 | File                     | Controls                                              |
 | ------------------------ | ----------------------------------------------------- |
-| `_data/home.yml`         | Sidebar tagline (with its struck-out words), homepage intro, and the four homepage cards |
+| `_data/home.yml`         | Homepage intro and the four homepage cards                                              |
 | `_data/social.yml`       | Sidebar icon links and the homepage card buttons (`icon` maps to a symbol in `_includes/icons.html`) |
 | `_data/nav.yml`          | Sidebar navigation items (Home, Writing)              |
 | `_data/experience.yml`, `_data/education.yml`, `_data/publications.yml` | Not shown on the page any more; they still feed `llms.txt` and the JSON-LD |

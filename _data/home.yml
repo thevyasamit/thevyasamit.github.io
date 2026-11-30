@@ -1,66 +1,47 @@
-# Everything on the homepage (and the sidebar tagline) that is prose rather
+# Everything on the homepage that is prose rather
 # than structure. Inline HTML is allowed (links, <em>, &mdash; and friends).
-
-# Sidebar line under the name. `struck` renders crossed out between the two.
-tagline:
-  before: I&rsquo;m a human trying to understand AI before
-  struck: AI starts understanding humans
-  after: ", AI starts taking over humanity!"
 
 intro:
   lede: >-
-    I&rsquo;m an AI and Research Software Engineer building software and
-    infrastructure for scientific computing and AI research.
-  detail: >-
-    At the <a href="https://icicle.osu.edu/">ICICLE AI Institute</a> at The
-    Ohio State University, I work with researchers, scientists, and domain
-    experts across multiple institutions to turn research ideas into reliable,
-    reusable systems: AI infrastructure, research platforms, and open-source
-    tools spanning ML infrastructure, retrieval, agentic AI, model serving,
-    and scientific software.
+    I work where research meets engineering, building the backend systems
+    that both AI and humans run on.
 
 # The cards on the homepage, in order. `links` are either a `social` key
 # (matched against `icon` in _data/social.yml, so each URL lives in one place)
-# or a `url` + `label` pair.
+# or a `url` + `label` pair. Keep `text` to a single line.
 doors:
   - kicker: Papers
     title: Publications
     icon: scholar
-    text: >-
-      I try to keep my Google Scholar profile up to date, and it does a much
-      better job of listing my papers than I would here.
+    text: All my papers, kept current on Google Scholar.
     links:
       - social: scholar
-        label: Open Google Scholar
+        label: Google Scholar
 
-  - kicker: Code
-    title: Things I build
-    icon: github
-    text: >-
-      Want to see the actual code? My GitHub has my projects, a lot of them
-      AI-powered.
+  - kicker: Writing
+    title: Things I write
+    icon: pen
+    text: Notes on tech, AI, business and philosophy.
     links:
-      - social: github
-        label: Visit my GitHub
+      - url: /writing/
+        label: Read
 
   - kicker: CV
     title: My course of life
     icon: cv
-    text: >-
-      Curious where I've been and what I've done so far? It's all in my CV,
-      and I'll try to keep it updated.
+    text: My most up-to-date CV.
     links:
       - url: /assets/Amit_Vyas_CV.pdf
-        label: Open my CV (PDF)
+        label: View
 
   - kicker: Networking
     title: Let's connect
     icon: wave
-    text: >-
-      Always happy to meet people working on interesting things. Say hi on
-      LinkedIn or X.
+    text: Happy to chat tech, business or philosophy.
     links:
       - social: linkedin
         label: LinkedIn
       - social: x
         label: X
+      - social: github
+        label: GitHub
