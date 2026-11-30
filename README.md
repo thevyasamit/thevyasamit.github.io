@@ -142,7 +142,7 @@ Adding a new social link needs an `<svg><symbol id="i-yourname">` in
 │                             CI resolves fresh — see note below)
 ├── _data/                   ALL editable content (YAML)
 ├── _layouts/                default → page / post
-├── _includes/               head, sidebar, footer, icons, schema
+├── _includes/               head, header, footer, icons, schema
 ├── _posts/                  the writing (Markdown)
 ├── _drafts/                 unpublished writing
 ├── writing/index.html       post index: tag filter + search
@@ -150,8 +150,8 @@ Adding a new social link needs an `<svg><symbol id="i-yourname">` in
 ├── 404.html
 ├── assets/
 │   ├── css/main.css         one stylesheet, tokenised
-│   ├── js/site.js           theme toggle, mobile nav, sidebar hide/show,
-│   │                         new-tab links, heading anchors
+│   ├── js/site.js           floating theme toggle, new-tab links,
+│   │                         heading anchors
 │   ├── js/writing.js        tag filtering + full-text search
 │   ├── Amit_Vyas_CV.pdf     the CV linked from the homepage
 │   ├── favicon.png

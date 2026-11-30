@@ -8,6 +8,10 @@ description: >-
 {%- assign home = site.data.home -%}
 
 <section class="intro" aria-labelledby="intro-h">
+  <img class="intro__photo"
+       src="{{ '/images/av-320.jpg' | relative_url }}"
+       alt="Portrait of {{ site.author.name }}"
+       width="320" height="369" fetchpriority="high" decoding="async">
   <p class="intro__hello">{{ home.intro.hello }}</p>
   <h1 id="intro-h">{{ home.intro.title }}</h1>
   <p class="intro__lede">{{ home.intro.lede }}</p>

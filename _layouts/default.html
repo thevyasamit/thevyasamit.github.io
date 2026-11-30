@@ -7,19 +7,17 @@
   <a class="skip-link" href="#main">Skip to main content</a>
   {% include icons.html %}
 
-  <div class="layout{% if page.url == "/" %} is-home{% endif %}">
-    {% include sidebar.html %}
-    <button class="sidebar-show" type="button" data-sidebar-toggle
-            aria-controls="sidebar" aria-expanded="true" title="Show sidebar">
-      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
-      <span class="u-visually-hidden">Show sidebar</span>
-    </button>
+  {% include header.html %}
 
-    <main class="main" id="main" tabindex="-1">
-      {{ content }}
-      {% include footer.html %}
-    </main>
-  </div>
+  <main class="main" id="main" tabindex="-1">
+    {{ content }}
+    {% include footer.html %}
+  </main>
+
+  <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode" title="Toggle dark mode">
+    <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+    <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+  </button>
 
   <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
   {% if page.search %}<script src="{{ '/assets/js/writing.js' | relative_url }}" defer></script>{% endif %}

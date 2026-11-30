@@ -1,11 +1,6 @@
 # Everything on the homepage that is prose rather
 # than structure. Inline HTML is allowed (links, <em>, &mdash; and friends).
 
-# Short line under my name in the sidebar, on every page.
-bio: >-
-  I work where research meets engineering, building the backend systems that
-  both AI and humans run on.
-
 intro:
   hello: Hi there,
   title: I&rsquo;m Amit.

@@ -1,4 +1,4 @@
-/* Site chrome: theme toggle, mobile nav, heading anchors. No dependencies. */
+/* Site chrome: theme toggle, scrollspy, heading anchors. No dependencies. */
 (function () {
   'use strict';
 
@@ -11,8 +11,9 @@
     if (toggle) {
       var dark = theme === 'dark';
       toggle.setAttribute('aria-pressed', String(dark));
-      var label = toggle.querySelector('.theme-toggle__label');
-      if (label) label.textContent = dark ? 'Light mode' : 'Dark mode';
+      var label = dark ? 'Switch to light mode' : 'Switch to dark mode';
+      toggle.setAttribute('aria-label', label);
+      toggle.setAttribute('title', label);
     }
   }
 
@@ -39,58 +40,6 @@
   };
   if (mq.addEventListener) mq.addEventListener('change', onSchemeChange);
   else if (mq.addListener) mq.addListener(onSchemeChange);
-
-  /* ------------------------------------------------------------ mobile nav */
-  var navToggle = document.querySelector('.nav-toggle');
-  var sidebar = document.getElementById('sidebar');
-
-  if (navToggle && sidebar) {
-    navToggle.addEventListener('click', function () {
-      var open = navToggle.getAttribute('aria-expanded') === 'true';
-      navToggle.setAttribute('aria-expanded', String(!open));
-      navToggle.setAttribute('aria-label', open ? 'Open navigation menu' : 'Close navigation menu');
-      sidebar.classList.toggle('is-open', !open);
-    });
-
-    // Close after following an in-page link on small screens.
-    sidebar.addEventListener('click', function (e) {
-      if (e.target.closest('a') && sidebar.classList.contains('is-open')) {
-        sidebar.classList.remove('is-open');
-        navToggle.setAttribute('aria-expanded', 'false');
-      }
-    });
-
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && sidebar.classList.contains('is-open')) {
-        sidebar.classList.remove('is-open');
-        navToggle.setAttribute('aria-expanded', 'false');
-        navToggle.focus();
-      }
-    });
-  }
-
-  /* ------------------------------------------------------- hide sidebar */
-  /* Desktop only: readers can fold the sidebar away. The choice is a
-     per-visitor convenience, so it lives in localStorage. */
-  var sidebarButtons = document.querySelectorAll('[data-sidebar-toggle]');
-
-  function setSidebar(hidden, byClick) {
-    if (hidden) root.setAttribute('data-sidebar', 'hidden');
-    else root.removeAttribute('data-sidebar');
-    sidebarButtons.forEach(function (b) { b.setAttribute('aria-expanded', String(!hidden)); });
-    if (byClick) {
-      try { localStorage.setItem('sidebar', hidden ? 'hidden' : 'shown'); } catch (e) { /* private mode */ }
-      var next = document.querySelector(hidden ? '.sidebar-show' : '.sidebar-hide');
-      if (next) next.focus();
-    }
-  }
-
-  setSidebar(root.getAttribute('data-sidebar') === 'hidden', false);
-  sidebarButtons.forEach(function (b) {
-    b.addEventListener('click', function () {
-      setSidebar(root.getAttribute('data-sidebar') !== 'hidden', true);
-    });
-  });
 
   /* ------------------------------------------------------------ scrollspy */
   /* Nav items like /#experience point at sections of the CURRENT page, so
@@ -127,10 +76,8 @@
   if (spyLinks.length) {
     // Offset the trigger line past the sticky header on small screens.
     var headerOffset = function () {
-      var sb = document.getElementById('sidebar');
-      if (!sb) return 0;
-      var pos = window.getComputedStyle(sb).position;
-      return pos === 'sticky' && window.innerWidth < 960 ? sb.offsetHeight : 0;
+      var hd = document.querySelector('.site-header');
+      return hd ? hd.offsetHeight : 0;
     };
 
     var applySpy = function () {

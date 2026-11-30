@@ -4,7 +4,14 @@
   so the site rolls over even if nothing was committed.
 {%- endcomment -%}
 <footer class="footer">
-  <p>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}.</p>
+  <div class="footer__left">
+    <p>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}.</p>
+    <ul class="social" aria-label="Elsewhere on the web">
+      {%- for s in site.data.social %}
+      <li><a href="{{ s.url }}" title="{{ s.name }}" rel="me noopener"><svg class="icon" aria-hidden="true"><use href="#i-{{ s.icon }}"></use></svg><span class="u-visually-hidden">{{ s.name }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </div>
   <p class="footer__meta">
     Built with <a href="https://jekyllrb.com/">Jekyll</a>, hosted on GitHub Pages.
     <a href="{{ '/feed.xml' | relative_url }}">RSS</a> &middot;
