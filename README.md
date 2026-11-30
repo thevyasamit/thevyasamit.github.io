@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://thevyasamit.github.io"><img src="images/personal_logo.png" alt="AV logo" width="120"></a>
+<a href="https://thevyasamit.github.io"><img src="images/personal_logo.png" alt="Amit Vyas logo" width="120"></a>
 
 # [Amit Vyas Public Website](https://thevyasamit.github.io)
 
@@ -154,7 +154,8 @@ Adding a new social link needs an `<svg><symbol id="i-yourname">` in
 │   │                         new-tab links, heading anchors
 │   ├── js/writing.js        tag filtering + full-text search
 │   ├── Amit_Vyas_CV.pdf     the CV linked from the homepage
-│   └── favicon.png
+│   ├── favicon.png
+│   └── favicon.svg
 ├── images/                  portrait, logo, derived icons, OG card,
 │                             post images (images/posts/<slug>/)
 ├── search.json              full-text index, generated at build
@@ -202,7 +203,7 @@ Total first paint is roughly **63 KB**, with no external requests other than the
 
 **Credits:** the site is written from scratch. Earlier versions used an
 [HTML5 UP](https://html5up.net/) template; none of that code remains.
-The AV monogram is my own logo.
+The AV monogram is my own logo; the master vector is `images/logo.svg`.
 
 ## SEO & discoverability
 

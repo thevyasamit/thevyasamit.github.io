@@ -9,8 +9,8 @@ granted to copy, modify, redistribute or reuse them without prior written
 permission from Amit Vyas:
 
   - Writing: everything in _posts/ and _drafts/.
-  - Images and brand: everything in images/ and assets/favicon.png, including
-    the portraits, the "AV" logo and the icons derived from it, the social
+  - Images and brand: everything in images/, assets/favicon.png and assets/favicon.svg, including
+    the portraits, the logo and the icons derived from it, the social
     card, and the images used in posts.
   - The CV: assets/Amit_Vyas_CV.pdf.
   - Personal profile text: _data/home.yml, _data/experience.yml,
