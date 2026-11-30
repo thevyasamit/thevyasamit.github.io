@@ -8,14 +8,13 @@ bio: >-
 
 intro:
   hello: Hi there,
-  title: Glad you&rsquo;re here.
+  title: I&rsquo;m Amit.
   lede: >-
-    You&rsquo;ll find a little about me in the panel on the left. I&rsquo;ve
-    organised this site into four broad sections below, so head to whichever
-    one you need.
+    I do research engineering and build backend software systems with AI, for
+    AI and humans. I also write about tech, business, philosophy and society.
   detail: >-
-    Some of what I write is all me; other times I talk it through and let AI
-    do the heavy lifting of writing it up. Either way, feel free to browse.
+    The site has four sections below: read what I write, get to know me, see
+    my research, or connect with me on socials.
 
 # The post featured at the bottom of the homepage (matched on its URL slug).
 featured: why-this-site-exists
