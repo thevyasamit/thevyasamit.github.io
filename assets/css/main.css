@@ -180,6 +180,7 @@ th { font-weight: 600; }
 }
 
 .profile__name { font-size: var(--step-1); font-weight: 650; letter-spacing: -0.02em; }
+.profile__bio { margin-top: 0.35rem; font-size: var(--step--1); line-height: 1.5; color: var(--text-muted); }
 .sidebar { position: relative; }
 
 .sidebar-hide, .sidebar-show {
@@ -367,19 +368,10 @@ th { font-weight: 600; }
 .pill:hover .icon { transform: translateX(1px); }
 .door .pill { padding: 0.32rem 0.75rem; }
 
-/* Latest writing */
-.latest__list { list-style: none; padding: 0; max-width: var(--measure); }
-.latest__list a {
-  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
-  gap: 0.25rem 1rem;
-  padding: 0.85rem 0;
-  border-bottom: 1px dashed var(--border);
-  color: var(--text); text-decoration: none;
-}
-.latest__list li:first-child a { border-top: 1px dashed var(--border); }
-.latest__title { font-weight: 600; }
-.latest__list a:hover .latest__title { color: var(--accent); }
-.latest__date { font-size: var(--step--1); color: var(--text-faint); font-variant-numeric: tabular-nums; }
+/* Featured note */
+.featured { max-width: var(--measure); }
+.featured__text { color: var(--text-muted); line-height: 1.65; }
+.featured .section-more { margin-top: 0.9rem; }
 
 /* 7. Writing / posts ---------------------------------------------------- */
 .page-header { margin-bottom: 2rem; max-width: var(--measure); }
@@ -604,7 +596,8 @@ h2:hover .heading-anchor, h3:hover .heading-anchor,
   .profile__link { flex-direction: row; align-items: center; gap: 0.6rem; }
   .profile__img { width: 2.25rem; height: 2.25rem; }
   .profile__name { font-size: var(--step-0); }
-  .sidebar-hide { display: none; }
+  .profile__bio, .sidebar-hide { display: none; }
+  .sidebar.is-open .profile__bio { display: block; grid-area: bio; margin: 0; }
   .sidebar.is-open .profile { display: contents; }
   .sidebar.is-open .profile__link { grid-area: profile; }
 
@@ -626,6 +619,7 @@ h2:hover .heading-anchor, h3:hover .heading-anchor,
     grid-template-columns: 1fr auto;
     grid-template-areas:
       "profile toggle"
+      "bio     bio"
       "nav     nav"
       "social  theme";
     row-gap: 1rem;

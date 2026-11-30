@@ -8,8 +8,8 @@ description: >-
 {%- assign home = site.data.home -%}
 
 <section class="intro" aria-labelledby="intro-h">
-  <p class="intro__hello">Hi, I&rsquo;m</p>
-  <h1 id="intro-h">{{ site.author.name }}</h1>
+  <p class="intro__hello">{{ home.intro.hello }}</p>
+  <h1 id="intro-h">{{ home.intro.title }}</h1>
   <p class="intro__lede">{{ home.intro.lede }}</p>
   {%- if home.intro.detail %}
   <p class="intro__detail">{{ home.intro.detail }}</p>
@@ -51,22 +51,14 @@ description: >-
   </ul>
 </section>
 
-{%- if site.posts.size > 0 %}
-<section class="latest" aria-labelledby="latest-h">
-  <h2 id="latest-h">Latest writing</h2>
-  <ul class="latest__list">
-    {%- for post in site.posts limit: 3 %}
-    <li>
-      <a href="{{ post.url | relative_url }}">
-        <span class="latest__title">{{ post.title }}</span>
-        <time class="latest__date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
-      </a>
-    </li>
-    {%- endfor %}
-  </ul>
+{%- assign featured = site.posts | where_exp: 'p', 'p.url contains home.featured' | first %}
+{%- if featured %}
+<section class="featured" aria-labelledby="featured-h">
+  <h2 id="featured-h">{{ featured.title }}</h2>
+  <p class="featured__text">{{ featured.description }}</p>
   <p class="section-more">
-    <a href="{{ '/writing/' | relative_url }}">
-      All writing
+    <a href="{{ featured.url | relative_url }}">
+      Read the note
       <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
     </a>
   </p>

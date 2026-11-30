@@ -1,10 +1,24 @@
 # Everything on the homepage that is prose rather
 # than structure. Inline HTML is allowed (links, <em>, &mdash; and friends).
 
+# Short line under my name in the sidebar, on every page.
+bio: >-
+  I work where research meets engineering, building the backend systems that
+  both AI and humans run on.
+
 intro:
+  hello: Hi there,
+  title: Glad you&rsquo;re here.
   lede: >-
-    I work where research meets engineering, building the backend systems
-    that both AI and humans run on.
+    You&rsquo;ll find a little about me in the panel on the left. I&rsquo;ve
+    organised this site into four broad sections below, so head to whichever
+    one you need.
+  detail: >-
+    Some of what I write is all me; other times I talk it through and let AI
+    do the heavy lifting of writing it up. Either way, feel free to browse.
+
+# The post featured at the bottom of the homepage (matched on its URL slug).
+featured: why-this-site-exists
 
 # The cards on the homepage, in order. `links` are either a `social` key
 # (matched against `icon` in _data/social.yml, so each URL lives in one place)
@@ -27,7 +41,7 @@ doors:
         label: Read
 
   - kicker: CV
-    title: My course of life
+    title: My professional course of life
     icon: cv
     text: My most up-to-date CV.
     links:
