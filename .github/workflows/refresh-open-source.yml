@@ -1,0 +1,60 @@
+name: Refresh open-source stats
+
+# Rebuilds _data/open_source.json (repos I've had PRs merged into, with their
+# star counts) every weekend, commits it, and redeploys the site.
+#
+# A push made with GITHUB_TOKEN does not trigger other workflows, so the
+# deploy is started explicitly with `gh workflow run` (workflow_dispatch is
+# the documented exception to that rule).
+#
+# The file carries `updated_at`, so every run commits. That weekly commit also
+# keeps the repo "active", which stops GitHub from disabling this schedule
+# after 60 days without activity.
+
+on:
+  schedule:
+    - cron: '0 6 * * 6'   # Saturday 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit the refreshed JSON
+  actions: write    # dispatch deploy.yml
+
+concurrency:
+  group: refresh-open-source
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+
+      - name: Fetch repos and star counts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ruby script/refresh-open-source.rb
+
+      - name: Commit if changed
+        id: commit
+        run: |
+          if git diff --quiet -- _data/open_source.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/open_source.json
+          git commit -m "Refresh open-source stats"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Redeploy site
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref "${{ github.ref_name }}"

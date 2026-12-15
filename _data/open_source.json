@@ -1,0 +1,197 @@
+{
+  "updated_at": "2026-12-15",
+  "total_stars": 68,
+  "total_merged_prs": 67,
+  "repo_count": 19,
+  "org_count": 3,
+  "orgs": [
+    {
+      "login": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai",
+      "stars": 54
+    },
+    {
+      "login": "tapis-project",
+      "url": "https://github.com/tapis-project",
+      "stars": 14
+    },
+    {
+      "login": "OSU-SAI-Lab",
+      "url": "https://github.com/OSU-SAI-Lab",
+      "stars": 0
+    }
+  ],
+  "repos": [
+    {
+      "repo": "tapis-project/tapis-ui",
+      "owner": "tapis-project",
+      "url": "https://github.com/tapis-project/tapis-ui",
+      "description": "UI for Tapis",
+      "stars": 14,
+      "merged_prs": 10,
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repo": "ICICLE-ai/smart_labeler",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/smart_labeler",
+      "description": "Smart Labeler : Zero/Few shot annotation for dataset creation",
+      "stars": 12,
+      "merged_prs": 6,
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repo": "ICICLE-ai/workflow-orchestrator",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/workflow-orchestrator",
+      "description": "An extensible workflow orchestration platform that manages the full ML lifecycle — ingesting data from HPC, cloud, and drone sources; harmonizing it into ZARR cubes; training and publishing models via PMC; and delivering inference results with uncertainty quantification.",
+      "stars": 11,
+      "merged_prs": 2,
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repo": "ICICLE-ai/intelligent-edge-management-service",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/intelligent-edge-management-service",
+      "description": "Intelligent Orchestration and Controller Service for deploying and managing AI applications on edge devices.",
+      "stars": 10,
+      "merged_prs": 1,
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repo": "ICICLE-ai/opencv-image-playground",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/opencv-image-playground",
+      "description": "OpenCV image playground",
+      "stars": 9,
+      "merged_prs": 2,
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repo": "ICICLE-ai/training-catalog",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/training-catalog",
+      "description": "One searchable home for every ICICLE AI component: docs, API references, tutorials and workshops, generated from each component's README",
+      "stars": 4,
+      "merged_prs": 12,
+      "license": "GPL-3.0"
+    },
+    {
+      "repo": "ICICLE-ai/Food-Access-Model",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/Food-Access-Model",
+      "description": null,
+      "stars": 3,
+      "merged_prs": 2,
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repo": "ICICLE-ai/I-SAW_Portal",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/I-SAW_Portal",
+      "description": "Portal website for TACC",
+      "stars": 2,
+      "merged_prs": 1,
+      "license": "Apache-2.0"
+    },
+    {
+      "repo": "ICICLE-ai/icicle-ai-embed-service",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/icicle-ai-embed-service",
+      "description": "Self-hosted, OpenAI-compatible /v2/embeddings API backend. Runs Google's EmbeddingGemma 2 in-process on CPU with ONNX Runtime (int8), or proxies any OpenAI-compatible model server such as llama.cpp, vLLM or HF TEI. Vendor-neutral JWT/OIDC auth, Redis query cache and limits, all set by env",
+      "stars": 1,
+      "merged_prs": 13,
+      "license": "GPL-3.0"
+    },
+    {
+      "repo": "ICICLE-ai/icicle-ai-vector-service",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/icicle-ai-vector-service",
+      "description": "Multi-tenant vector search for RAG with per-user isolated vector search as well as shared team collections. Hybrid search, CPU reranking, any OIDC login. Supports plug-in rerankers (custom TEI, vLLM or Cohere-compatible GPU server).",
+      "stars": 1,
+      "merged_prs": 5,
+      "license": "GPL-3.0"
+    },
+    {
+      "repo": "ICICLE-ai/curriculum-generator",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/curriculum-generator",
+      "description": null,
+      "stars": 1,
+      "merged_prs": 1,
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repo": "ICICLE-ai/SMART-COMPILER",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/SMART-COMPILER",
+      "description": null,
+      "stars": 0,
+      "merged_prs": 3,
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repo": "ICICLE-ai/HARP-UI",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/HARP-UI",
+      "description": null,
+      "stars": 0,
+      "merged_prs": 2,
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repo": "ICICLE-ai/hpc-mcp-server",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/hpc-mcp-server",
+      "description": null,
+      "stars": 0,
+      "merged_prs": 2,
+      "license": "MIT"
+    },
+    {
+      "repo": "ICICLE-ai/ArrayMorph",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/ArrayMorph",
+      "description": null,
+      "stars": 0,
+      "merged_prs": 1,
+      "license": "MIT"
+    },
+    {
+      "repo": "ICICLE-ai/FNAS-LCD",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/FNAS-LCD",
+      "description": "Service for Fast Neural Architecture Synthesizer for Latency Constrained Deployment",
+      "stars": 0,
+      "merged_prs": 1,
+      "license": "GPL-3.0"
+    },
+    {
+      "repo": "ICICLE-ai/kaiair",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/kaiair",
+      "description": null,
+      "stars": 0,
+      "merged_prs": 1,
+      "license": "BSD-3-Clause"
+    },
+    {
+      "repo": "ICICLE-ai/science-agent-backend",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/science-agent-backend",
+      "description": null,
+      "stars": 0,
+      "merged_prs": 1,
+      "license": "MIT"
+    },
+    {
+      "repo": "OSU-SAI-Lab/osc-summer-camp-essentials",
+      "owner": "OSU-SAI-Lab",
+      "url": "https://github.com/OSU-SAI-Lab/osc-summer-camp-essentials",
+      "description": "OSC summer camp essentials",
+      "stars": 0,
+      "merged_prs": 1,
+      "license": null
+    }
+  ]
+}

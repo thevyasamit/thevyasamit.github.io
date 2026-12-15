@@ -18,6 +18,20 @@ description: >-
   {%- if home.intro.detail %}
   <p class="intro__detail">{{ home.intro.detail }}</p>
   {%- endif %}
+  {%- comment -%}
+    Refreshed weekly by .github/workflows/refresh-open-source.yml.
+  {%- endcomment -%}
+  {%- assign oss = site.data.open_source %}
+  {%- if oss and oss.orgs.size > 0 %}
+  <p class="intro__oss">
+    Open-source contributions across
+    {%- for o in oss.orgs %}
+      {%- if forloop.last and forloop.length > 1 %} and{% elsif forloop.first == false %},{% endif %}
+      <a href="{{ o.url }}" rel="noopener">{{ o.login }}</a>
+    {%- endfor %}
+    &middot; <span class="intro__stars">{{ oss.total_stars }}&#9733;</span> and counting.
+  </p>
+  {%- endif %}
 </section>
 
 {%- comment -%}

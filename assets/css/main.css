@@ -253,6 +253,15 @@ th { font-weight: 600; }
 
 .intro__lede { font-size: var(--step-1); color: var(--text); line-height: 1.5; }
 .intro__detail { margin-top: 0.9rem; color: var(--text-muted); line-height: 1.65; }
+.intro__oss {
+  margin-top: 0.9rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+.intro__oss a { color: var(--text); }
+.intro__stars { color: var(--accent); font-weight: 600; white-space: nowrap; }
 
 .intro__hello {
   font-family: var(--font-mono);
