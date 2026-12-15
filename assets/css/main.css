@@ -260,6 +260,7 @@ th { font-weight: 600; }
   color: var(--text-muted);
   line-height: 1.6;
 }
+.intro__oss-label { display: block; }
 .intro__oss a { color: var(--text); }
 .intro__stars { color: var(--accent); font-weight: 600; white-space: nowrap; }
 

@@ -7,9 +7,6 @@ intro:
   lede: >-
     I do research engineering and build backend software systems with AI, for
     AI and humans. I also write about tech, business, philosophy and society.
-  detail: >-
-    The site has four sections below: read what I write, get to know me, see
-    my research, or connect with me on socials.
 
 # The post featured at the bottom of the homepage (matched on its URL slug).
 featured: why-this-site-exists
