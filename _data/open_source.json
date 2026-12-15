@@ -1,14 +1,14 @@
 {
   "updated_at": "2026-12-15",
-  "total_stars": 68,
-  "total_merged_prs": 67,
-  "repo_count": 19,
+  "total_stars": 73,
+  "total_merged_prs": 69,
+  "repo_count": 21,
   "org_count": 3,
   "orgs": [
     {
       "login": "ICICLE-ai",
       "url": "https://github.com/ICICLE-ai",
-      "stars": 54
+      "stars": 59
     },
     {
       "login": "tapis-project",
@@ -72,7 +72,7 @@
       "owner": "ICICLE-ai",
       "url": "https://github.com/ICICLE-ai/training-catalog",
       "description": "One searchable home for every ICICLE AI component: docs, API references, tutorials and workshops, generated from each component's README",
-      "stars": 4,
+      "stars": 5,
       "merged_prs": 12,
       "license": "GPL-3.0"
     },
@@ -86,20 +86,11 @@
       "license": "BSD-3-Clause"
     },
     {
-      "repo": "ICICLE-ai/I-SAW_Portal",
-      "owner": "ICICLE-ai",
-      "url": "https://github.com/ICICLE-ai/I-SAW_Portal",
-      "description": "Portal website for TACC",
-      "stars": 2,
-      "merged_prs": 1,
-      "license": "Apache-2.0"
-    },
-    {
       "repo": "ICICLE-ai/icicle-ai-embed-service",
       "owner": "ICICLE-ai",
       "url": "https://github.com/ICICLE-ai/icicle-ai-embed-service",
       "description": "Self-hosted, OpenAI-compatible /v2/embeddings API backend. Runs Google's EmbeddingGemma 2 in-process on CPU with ONNX Runtime (int8), or proxies any OpenAI-compatible model server such as llama.cpp, vLLM or HF TEI. Vendor-neutral JWT/OIDC auth, Redis query cache and limits, all set by env",
-      "stars": 1,
+      "stars": 2,
       "merged_prs": 13,
       "license": "GPL-3.0"
     },
@@ -108,9 +99,27 @@
       "owner": "ICICLE-ai",
       "url": "https://github.com/ICICLE-ai/icicle-ai-vector-service",
       "description": "Multi-tenant vector search for RAG with per-user isolated vector search as well as shared team collections. Hybrid search, CPU reranking, any OIDC login. Supports plug-in rerankers (custom TEI, vLLM or Cohere-compatible GPU server).",
-      "stars": 1,
+      "stars": 2,
       "merged_prs": 5,
       "license": "GPL-3.0"
+    },
+    {
+      "repo": "ICICLE-ai/DocGen",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/DocGen",
+      "description": "Turn your personal or org's public READMEs into one structured, searchable docs catalog, with AI agent skills and free GitHub Pages hosting.",
+      "stars": 2,
+      "merged_prs": 1,
+      "license": "MIT"
+    },
+    {
+      "repo": "ICICLE-ai/I-SAW_Portal",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/I-SAW_Portal",
+      "description": "Portal website for TACC",
+      "stars": 2,
+      "merged_prs": 1,
+      "license": "Apache-2.0"
     },
     {
       "repo": "ICICLE-ai/curriculum-generator",
@@ -183,6 +192,15 @@
       "stars": 0,
       "merged_prs": 1,
       "license": "MIT"
+    },
+    {
+      "repo": "ICICLE-ai/secure-privacy-participant-server",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/secure-privacy-participant-server",
+      "description": "S.E.C.U.R.E. Privacy (Secure Exchange, Compliance, Understanding & Risk Evaluation) - Participant server: datasets, privacy tooling and local training",
+      "stars": 0,
+      "merged_prs": 1,
+      "license": "BSD-3-Clause"
     },
     {
       "repo": "OSU-SAI-Lab/osc-summer-camp-essentials",
