@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-19",
   "total_stars": 73,
-  "total_merged_prs": 69,
-  "repo_count": 21,
+  "total_merged_prs": 75,
+  "repo_count": 22,
   "org_count": 3,
   "orgs": [
     {
@@ -37,7 +37,7 @@
       "url": "https://github.com/ICICLE-ai/smart_labeler",
       "description": "Smart Labeler : Zero/Few shot annotation for dataset creation",
       "stars": 12,
-      "merged_prs": 6,
+      "merged_prs": 7,
       "license": "BSD-3-Clause"
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://github.com/ICICLE-ai/workflow-orchestrator",
       "description": "An extensible workflow orchestration platform that manages the full ML lifecycle — ingesting data from HPC, cloud, and drone sources; harmonizing it into ZARR cubes; training and publishing models via PMC; and delivering inference results with uncertainty quantification.",
       "stars": 11,
-      "merged_prs": 2,
+      "merged_prs": 3,
       "license": "BSD-3-Clause"
     },
     {
@@ -73,7 +73,7 @@
       "url": "https://github.com/ICICLE-ai/training-catalog",
       "description": "One searchable home for every ICICLE AI component: docs, API references, tutorials and workshops, generated from each component's README",
       "stars": 5,
-      "merged_prs": 12,
+      "merged_prs": 15,
       "license": "GPL-3.0"
     },
     {
@@ -162,6 +162,15 @@
       "owner": "ICICLE-ai",
       "url": "https://github.com/ICICLE-ai/ArrayMorph",
       "description": null,
+      "stars": 0,
+      "merged_prs": 1,
+      "license": "MIT"
+    },
+    {
+      "repo": "ICICLE-ai/auto-opt-tabular-service",
+      "owner": "ICICLE-ai",
+      "url": "https://github.com/ICICLE-ai/auto-opt-tabular-service",
+      "description": "Tabular Automated Deep Learning",
       "stars": 0,
       "merged_prs": 1,
       "license": "MIT"
