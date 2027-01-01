@@ -491,6 +491,7 @@ th { font-weight: 600; }
 .post__body ul, .post__body ol { padding-left: 1.3rem; }
 .post__body li + li { margin-top: 0.35em; }
 .post__body img { border-radius: var(--radius); border: 1px solid var(--border); }
+.post__body .math { overflow-x: auto; overflow-y: hidden; padding: 0.25rem 0; font-size: 1.15em; }
 .post__body figcaption { font-size: var(--step--1); color: var(--text-faint); margin-top: 0.5rem; }
 
 .heading-anchor {
