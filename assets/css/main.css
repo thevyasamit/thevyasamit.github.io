@@ -492,6 +492,9 @@ th { font-weight: 600; }
 .post__body li + li { margin-top: 0.35em; }
 .post__body img { border-radius: var(--radius); border: 1px solid var(--border); }
 .post__body .math { overflow-x: auto; overflow-y: hidden; padding: 0.25rem 0; font-size: 1.15em; }
+.post__body p, .post__body li { text-align: justify; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 7 3 3; }
+.post__body img { margin-inline: auto; }
+.post__body figure, .post__body figcaption, .post__body p:has(> img) { text-align: center; }
 .post__body figcaption { font-size: var(--step--1); color: var(--text-faint); margin-top: 0.5rem; }
 
 .heading-anchor {
